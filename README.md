@@ -315,7 +315,7 @@ The application is now ready to use.
 * [ ] User authentication
 * [ ] Docker support
 * [ ] GitHub Actions CI/CD
-* [ ] Model comparison (LightGBM vs XGBoost)
+* [ ] LightGBM Modeel
 
 ---
 
