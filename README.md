@@ -6,7 +6,8 @@
 [![Flask](https://img.shields.io/badge/Flask-Backend-black?style=for-the-badge\&logo=flask\&logoColor=white)](https://flask.palletsprojects.com/)
 [![LightGBM](https://img.shields.io/badge/LightGBM-ML_Model-6DB33F?style=for-the-badge)](https://lightgbm.readthedocs.io/)
 [![Gemini AI](https://img.shields.io/badge/Google_Gemini-AI_Chat-4285F4?style=for-the-badge\&logo=google)](https://ai.google.dev/)
-[![summary]<img width="1671" height="802" alt="image" src="https://github.com/user-attachments/assets/054ffc6d-6e57-44b4-8d9a-7e841609c7cd" />
+[![summary]
+<img width="1671" height="802" alt="image" src="https://github.com/user-attachments/assets/054ffc6d-6e57-44b4-8d9a-7e841609c7cd" />
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 
