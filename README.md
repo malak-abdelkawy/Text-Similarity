@@ -40,7 +40,7 @@
 
 <img width="1307" height="724" alt="image" src="https://github.com/user-attachments/assets/98ddc670-0dff-4f7e-989e-47f31e290a6c" />
 
-### summary
+### Summary
 
 <img width="1671" height="802" alt="image" src="https://github.com/user-attachments/assets/054ffc6d-6e57-44b4-8d9a-7e841609c7cd" />
 ## 🧠 What Is This?
