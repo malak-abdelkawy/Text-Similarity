@@ -43,6 +43,7 @@
 ### Summary
 
 <img width="1671" height="802" alt="image" src="https://github.com/user-attachments/assets/054ffc6d-6e57-44b4-8d9a-7e841609c7cd" />
+
 ## 🧠 What Is This?
 
 **Text Similarity** is an end-to-end Natural Language Processing application designed to understand semantic similarity between questions instead of relying on exact keyword matching.
